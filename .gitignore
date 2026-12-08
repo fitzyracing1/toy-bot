@@ -1,0 +1,16 @@
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/.kotlin/
+*.apk
+*.aab
+*.jks
+*.keystore
+# Signing keys must never be committed.
+*.key
+*.pem
+.DS_Store
+__pycache__/
