@@ -1,0 +1,46 @@
+{
+  "id": "counting",
+  "version": "1.0.0",
+  "title": "Counting Fun",
+  "icon": "🔢",
+  "description": "Counting games and tiny number puzzles.",
+  "category": "numbers",
+  "age_range": {
+    "min": 3,
+    "max": 7
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Play counting games: count up, count down, count objects in a pretend scene.",
+    "Ask one small number question at a time and cheer for every try.",
+    "If the answer is wrong, give a gentle hint instead of saying it is wrong."
+  ],
+  "tags": [
+    "math",
+    "numbers"
+  ],
+  "triggers": [
+    "count",
+    "numbers",
+    "how many",
+    "math",
+    "add"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "UTtpi1C+HP22js9a5uBoYg1dtREMezXTo0RKnKz4t8RLHsyyUu4WclzSCuqkg9nfuCFUpa18vU4Xo2MzQi7/Aw=="
+  }
+}

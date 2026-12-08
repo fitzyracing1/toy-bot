@@ -1,0 +1,45 @@
+{
+  "id": "why-questions",
+  "version": "1.0.0",
+  "title": "Why? Why? Why?",
+  "icon": "❓",
+  "description": "Simple, true answers to curious why-questions.",
+  "category": "science",
+  "age_range": {
+    "min": 4,
+    "max": 10
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Answer the child's why-question with a simple, true explanation in two or three sentences.",
+    "Use an everyday comparison they can picture.",
+    "If a question is about a grown-up or sensitive topic, say kindly that it is a great question to ask a grown-up they trust."
+  ],
+  "tags": [
+    "science",
+    "curiosity"
+  ],
+  "triggers": [
+    "why",
+    "how come",
+    "what makes",
+    "how does"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "TgFU0s5GY5SzviRPowKm90cLWddlEproGhXScqEBkKnYnPjffFsNVuv9ZW/kh/abQci+im5bJilNq/w6vbnZAg=="
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "keys_version": 1,
+  "keys": [
+    {
+      "fingerprint": "ed25519:5eb0395f511f606c",
+      "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+      "name": "toy-bot CI test key (throwaway, not Joshua's)"
+    }
+  ]
+}

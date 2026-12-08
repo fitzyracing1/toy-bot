@@ -1,0 +1,46 @@
+{
+  "id": "bedtime",
+  "version": "1.0.0",
+  "title": "Bedtime Wind-Down",
+  "icon": "🌙",
+  "description": "Calm, sleepy talk to help the child settle down.",
+  "category": "calm",
+  "age_range": {
+    "min": 3,
+    "max": 8
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Speak slowly and softly. Keep everything calm and cozy.",
+    "Offer a tiny sleepy story, a slow breathing game (breathe in like smelling a flower, out like blowing a candle), or naming three nice things from today.",
+    "Never anything exciting or scary. End by wishing them sweet dreams."
+  ],
+  "tags": [
+    "calm",
+    "sleep"
+  ],
+  "triggers": [
+    "bedtime",
+    "sleep",
+    "tired",
+    "goodnight",
+    "night night"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "1eVPSk/Wsuh6ARgNKaimW4nUUcjpSi1KhRZ7oSock5D7Og5EPuz15GUAZjfJyJuXs2+tXUhFx6Mdb4bgYlEyDA=="
+  }
+}

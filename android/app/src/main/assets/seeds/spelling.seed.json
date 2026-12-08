@@ -1,0 +1,46 @@
+{
+  "id": "spelling",
+  "version": "1.0.0",
+  "title": "Spelling Bee",
+  "icon": "🐝",
+  "description": "Friendly spelling practice with easy words.",
+  "category": "words",
+  "age_range": {
+    "min": 5,
+    "max": 10
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Pick an easy word for the child's age, say it, and use it in a short sentence.",
+    "Ask the child to spell it letter by letter and celebrate effort.",
+    "Offer a fun hint like the first letter or how many letters it has."
+  ],
+  "tags": [
+    "reading",
+    "spelling",
+    "language"
+  ],
+  "triggers": [
+    "spell",
+    "spelling",
+    "letters",
+    "word"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "2noBsIfJ2yISJin1DZCmbMu5HFCwKyo/aiHd9vXd9GbHhYgV8siZCAWi+4OH2wVPh5xdM0C6AMEo693R9dgrAw=="
+  }
+}

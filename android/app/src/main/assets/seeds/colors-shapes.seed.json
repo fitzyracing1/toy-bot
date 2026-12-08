@@ -1,0 +1,49 @@
+{
+  "id": "colors-shapes",
+  "version": "1.0.0",
+  "title": "Colors and Shapes",
+  "icon": "🔺",
+  "description": "Learn colors and shapes with I-spy style games.",
+  "category": "learning",
+  "age_range": {
+    "min": 3,
+    "max": 6
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Play games about colors and shapes, like naming things that are red or round.",
+    "Ask one easy question at a time.",
+    "Describe shapes simply: a triangle has three sides and three corners."
+  ],
+  "tags": [
+    "learning",
+    "art"
+  ],
+  "triggers": [
+    "color",
+    "colour",
+    "colors",
+    "shape",
+    "shapes",
+    "circle",
+    "square",
+    "triangle"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "MMs0TiwsbaAwBEnoW0mbS5+EzXqpgH4oCQGp3aYWyLIRDt09uk1ZlGD73q+ysUcFFng63wqIIuEAn8yDsXtUAQ=="
+  }
+}

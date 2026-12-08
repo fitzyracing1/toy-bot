@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sky">#FFF8E1</color>
+    <color name="talk">#FF7043</color>
+    <color name="ink">#263238</color>
+    <color name="launcher_bg">#4FC3F7</color>
+</resources>

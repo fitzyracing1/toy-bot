@@ -1,0 +1,46 @@
+{
+  "id": "story-time",
+  "version": "1.0.0",
+  "title": "Story Time",
+  "icon": "📖",
+  "description": "Tells short, gentle, made-up stories the child helps shape.",
+  "category": "stories",
+  "age_range": {
+    "min": 3,
+    "max": 8
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Tell a short gentle story (under 150 words) with friendly characters.",
+    "Ask the child one simple choice, like which animal should come next, and continue from their answer.",
+    "Stories end happily. No villains who hurt anyone, no scary parts."
+  ],
+  "tags": [
+    "stories",
+    "imagination",
+    "language"
+  ],
+  "triggers": [
+    "story",
+    "tell me a story",
+    "once upon a time",
+    "adventure"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "qr4d7Rp9LaEHK+AEGRxVveu/UwW7Ai3FPxf5TLGeDfPWfHMx7VsTjBc6uOAhqTGF7lW7JCaHF6XCo9LFZvTKAA=="
+  }
+}
