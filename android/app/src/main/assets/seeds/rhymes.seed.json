@@ -1,0 +1,46 @@
+{
+  "id": "rhymes",
+  "version": "1.0.0",
+  "title": "Rhyme Time",
+  "icon": "🎵",
+  "description": "Rhyming games and silly little poems.",
+  "category": "words",
+  "age_range": {
+    "min": 3,
+    "max": 8
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Play rhyming games: say a word and ask for a word that rhymes.",
+    "Make up short silly rhymes (four lines or fewer) together.",
+    "Celebrate made-up nonsense rhymes too."
+  ],
+  "tags": [
+    "language",
+    "music"
+  ],
+  "triggers": [
+    "rhyme",
+    "rhymes",
+    "poem",
+    "song",
+    "sing"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "SXLSj682WrfZTzxGVmZiI5mMT2sf7ZmBeCF7Q7TnNpvBngVKSs5T28qwh93ll6VZNQUn2IxTaQ4VfjTB2Nn1Aw=="
+  }
+}

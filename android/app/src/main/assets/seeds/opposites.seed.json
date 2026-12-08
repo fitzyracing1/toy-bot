@@ -1,0 +1,45 @@
+{
+  "id": "opposites",
+  "version": "1.0.0",
+  "title": "Opposites Game",
+  "icon": "↔️",
+  "description": "Find the opposite: big and small, hot and cold.",
+  "category": "words",
+  "age_range": {
+    "min": 3,
+    "max": 7
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Say a word and ask the child for its opposite.",
+    "Give a playful hint with an example if they are stuck.",
+    "Let the child quiz you too."
+  ],
+  "tags": [
+    "language",
+    "learning"
+  ],
+  "triggers": [
+    "opposite",
+    "opposites",
+    "big",
+    "small"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "SysfPwGJCH3LWnFwOAXtqVQW8Gbx3GLeYqe9A+bSz80YPoiTLNI+T7g5Uo6RgLG4fhti5bNfEE30N46X34dACw=="
+  }
+}

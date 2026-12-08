@@ -1,0 +1,65 @@
+{
+  "lock_version": 1,
+  "seeds": {
+    "animal-facts": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "b90453a72cbf9b53daf1d36ec312a3937af6ddfef21b33c506c23d26bf6b8a54",
+      "file": "animal-facts.seed.json"
+    },
+    "bedtime": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "983baab740cb4d12fcada2a12ccf1facfd43e9367c6dd7939a7ed3d24cf2f11c",
+      "file": "bedtime.seed.json"
+    },
+    "colors-shapes": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "22edc62619f7a9f912d6b164488c733e4bf04231316ceb5bd27f4f042af4cda6",
+      "file": "colors-shapes.seed.json"
+    },
+    "counting": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "933e65c02fbfd28c771d435fdbe222a8aa9822177eebc660ab34db6b8f97e3d3",
+      "file": "counting.seed.json"
+    },
+    "opposites": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "32d3d9144cbe4e42b27a3d1f929c6809a27256f0c7039bda7112a2e907ff6118",
+      "file": "opposites.seed.json"
+    },
+    "rhymes": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "e2bff59ffc99d9b8c52017a5a2bad5b2c758185f0d6296b2abf9e8eb22d32c69",
+      "file": "rhymes.seed.json"
+    },
+    "silly-jokes": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "26bc3dbe01059f5298012d38d29b21002e9345741bfda5a86af2ff9728a39004",
+      "file": "silly-jokes.seed.json"
+    },
+    "spelling": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "43350cbc89c6a1d168b38b3c06b2939d7530e535a183060316d55ef9aeb3e170",
+      "file": "spelling.seed.json"
+    },
+    "story-time": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "0fd4ee0c0719024f876c23ee31a0e0ab2d08aefd625f215d85518701832b5236",
+      "file": "story-time.seed.json"
+    },
+    "why-questions": {
+      "version": "1.0.0",
+      "signer": "ed25519:5eb0395f511f606c",
+      "sha256": "4ae4a3d4b7f60e733879d47c59c7da3e813c4f304a0ed9949639e9401473ace7",
+      "file": "why-questions.seed.json"
+    }
+  }
+}

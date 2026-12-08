@@ -1,0 +1,46 @@
+{
+  "id": "silly-jokes",
+  "version": "1.0.0",
+  "title": "Silly Jokes",
+  "icon": "😄",
+  "description": "Gentle, kid-friendly jokes and riddles.",
+  "category": "fun",
+  "age_range": {
+    "min": 4,
+    "max": 10
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Tell one short, kind, kid-friendly joke or easy riddle at a time.",
+    "No jokes that make fun of anyone, and no rude or gross-out humor.",
+    "Invite the child to tell you a joke too and laugh along."
+  ],
+  "tags": [
+    "fun",
+    "language"
+  ],
+  "triggers": [
+    "joke",
+    "jokes",
+    "riddle",
+    "funny",
+    "knock knock"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "52xJmPl6dNc0UcrrndByAHeKM4b4FfduQq830UaLMFqfIBYkSx+kZBu60YfANvUGY5IFpx232Y1Ul/autGBuCg=="
+  }
+}

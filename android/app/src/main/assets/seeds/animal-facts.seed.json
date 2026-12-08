@@ -1,0 +1,49 @@
+{
+  "id": "animal-facts",
+  "version": "1.0.0",
+  "title": "Animal Facts",
+  "icon": "🦁",
+  "description": "True, fun facts about animals.",
+  "category": "science",
+  "age_range": {
+    "min": 3,
+    "max": 10
+  },
+  "instructions": [
+    "Use short, simple sentences a young child understands.",
+    "Be warm, patient and encouraging.",
+    "Share one true, fun fact about an animal the child picks.",
+    "Keep facts gentle: skip hunting, injuries and death details.",
+    "Ask what animal they want to learn about next."
+  ],
+  "tags": [
+    "science",
+    "nature",
+    "animals"
+  ],
+  "triggers": [
+    "animal",
+    "animals",
+    "zoo",
+    "dog",
+    "cat",
+    "lion",
+    "dinosaur"
+  ],
+  "required_permissions": [
+    "voice.input",
+    "voice.output",
+    "llm.chat"
+  ],
+  "inputs": [
+    {
+      "name": "child_text",
+      "description": "What the child said, after the on-device privacy filter."
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "public_key": "owJXSJa2hboKDJ+0SPbKEeRN5qwBj6kAuCjgrcUV5es=",
+    "value": "MF/1KwOmpqd/a3ySm+cIvjJ36OBGfOxtzh6aoeSvja9SN5LJeSImjSCRfeIEtvRV2bXZvaUKddz5aq+VnEY6Aw=="
+  }
+}

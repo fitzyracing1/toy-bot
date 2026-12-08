@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Toy Bot</string>
+    <string name="grown_ups">Grown-ups</string>
+    <string name="talk">Hold\nto talk</string>
+    <string name="talk_description">Hold this button and talk to Toy Bot</string>
+    <string name="seed_button">%1$s\n%2$s</string>
+    <string name="pick_one">Pick a game, then hold the big button and talk!</string>
+    <string name="lets_play">Yay! Let\'s play %1$s. Hold the big button and talk to me!</string>
+    <string name="listening">I\'m listening…</string>
+    <string name="thinking">Hmm, let me think…</string>
+    <string name="didnt_hear">I didn\'t quite hear that. Hold the button and try again!</string>
+    <string name="not_set_up">Hi! Ask a grown-up to set me up first.</string>
+    <string name="no_key">I need a grown-up to finish setting me up before I can talk.</string>
+    <string name="cant_reach">Oops, my thinking cap is sleepy right now. Let\'s try again in a little bit!</string>
+    <string name="time_up">That\'s all the play time for today! See you tomorrow!</string>
+    <string name="need_mic">I need a grown-up to let me use the microphone so I can hear you.</string>
+    <string name="no_on_device_speech">This phone can\'t understand speech on its own yet. Ask a grown-up to check the settings.</string>
+    <string name="no_speech">This phone can\'t understand speech yet. Ask a grown-up for help.</string>
+
+    <string name="parent_create_pin">Create a parent PIN</string>
+    <string name="parent_enter_pin">Grown-ups only: enter the PIN</string>
+    <string name="parent_pin_rules">Use 4 to 8 digits.</string>
+    <string name="pin">PIN</string>
+    <string name="pin_again">PIN again</string>
+    <string name="pin_mismatch">The two PINs don\'t match.</string>
+    <string name="pin_wrong">Wrong PIN.</string>
+    <string name="pin_locked">Too many tries. Wait a minute.</string>
+    <string name="unlock">Unlock</string>
+    <string name="parent_child">Child</string>
+    <string name="child_age">Child\'s age (2 to 12)</string>
+    <string name="daily_limit">Daily play limit in minutes (0 = no limit)</string>
+    <string name="used_today">Used today: %1$d min</string>
+    <string name="parent_ai">AI service</string>
+    <string name="parent_ai_note">Only the text of each turn (after the privacy filter) is sent to this HTTPS address. No audio, no account, no analytics.</string>
+    <string name="base_url">API address (https://…)</string>
+    <string name="model">Model</string>
+    <string name="api_key">API key</string>
+    <string name="api_key_saved">API key saved (type a new one to replace it)</string>
+    <string name="on_device_only">On-device speech recognition only (recommended)</string>
+    <string name="parent_keys">Trusted seed signers</string>
+    <string name="parent_keys_note">Seeds load only if signed by a key you trust and pinned in the lock file.</string>
+    <string name="key_line">%1$s\n%2$s</string>
+    <string name="parent_seeds">Activities (seeds)</string>
+    <string name="seed_line">%1$s %2$s (ages %3$d–%4$d)\n%5$s</string>
+    <string name="enable_for_age">Turn on everything for this age</string>
+    <string name="refused_header">Refused seeds:</string>
+    <string name="parent_topics">Today\'s topics (on this phone only)</string>
+    <string name="no_topics">Nothing yet today.</string>
+    <string name="clear_topics">Clear topics</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="forget_key">Delete saved API key</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="done">Done</string>
+    <string name="bad_age">Age must be 2 to 12.</string>
+    <string name="bad_limit">Limit must be 0 to 600 minutes.</string>
+    <string name="bad_url">The API address must start with https://</string>
+</resources>
